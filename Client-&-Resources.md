@@ -1,4 +1,4 @@
-# **Method**
+# **Client**
 To effectively utilize Redfish methods, a RESTful API client is recommended to invoke Redfish APIs. To follow the examples in this document, install the Google Chrome extension to use Talend Cloud API Tester. To install the Free Edition, download Chrome, go to Chrome extensions, and search for Talend API Tester.
 
 # **Resources**
